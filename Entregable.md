@@ -48,7 +48,7 @@ Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá 
 
 # Diagrama de Componentes del Sistema
 
-![Components-Components drawio](https://user-images.githubusercontent.com/53051441/154876814-74401247-8114-41d0-9e1c-19e86d96eb62.png)
+![Components-Components drawio](https://user-images.githubusercontent.com/53051441/154899354-7360a21e-189d-4c48-b142-59757d251c36.png)
 
 **Nota:** Se sugiere abrir la imagen en una nueva pestaña para una merjor visualización.
 
