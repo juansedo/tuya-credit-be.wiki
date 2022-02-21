@@ -12,7 +12,4 @@ Desarrollar una aplicación móvil que le permita a los usuarios de tarjetas de 
 
 ![image](https://user-images.githubusercontent.com/53051441/154875767-c3f522e5-b486-480d-89e7-a64e6bf1b0cc.png)
 
-hola
-![Diagrama_Clases](https://user-images.githubusercontent.com/53051441/154875818-9096c2f3-00d4-4791-9878-2e674a8c3439.jpg)
-
 # Diagrama de Componentes del Sistema
