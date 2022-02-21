@@ -9,6 +9,6 @@
 * Juan Camilo Jiménez Rojas - <jcjimenez@eafit.edu.co>
 
 # Enlaces
-* Entregable
-* Guia de estilo de programación
-* Reglas de programación
+* [Entregable](https://github.com/juansedo/tuya-credit-be/wiki/Entregable)
+* [Guia de estilo de programación](https://github.com/juansedo/tuya-credit-be/wiki/Guia-de-Estilo-de-Programaci%C3%B3n)
+* [Reglas de programación](https://github.com/juansedo/tuya-credit-be/wiki/Reglas-de-Programaci%C3%B3n)
