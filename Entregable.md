@@ -38,7 +38,13 @@ En cuanto a tiempos de respuesta, siguiendo los lineamientos de experiencia de u
 Además de esto, el sistema estará acoplado bajo una arquitectura de tres capas, las cuales son la capa de presentación, de aplicación y de base de datos.
 Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá contar con un balanceador de carga HTTP.  
 
-<!-- # Requisitos No Funcionales - Atributos de Calidad -->
+# Requisitos No Funcionales - Atributos de Calidad
+
+* **[CTNFR-001]:** El sistema debre proveer acceso para usuarios autenticados.
+* **[CTNFR-002]:** El sistema debe estar preparado para una concurrencia de 300000 usuarios.
+* **[CTNFR-003]:** El sistema en su capa de aplicación debe de tener un auto escalamiento en sus servidores.
+* **[CTNFR-004]:** El sistema debe proveer un plan de backup de base de datos cada 7 días.
+ 
 
 # Diagrama de Clases
 
