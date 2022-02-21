@@ -50,5 +50,9 @@ Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá 
 
 ![Components-Components drawio](https://user-images.githubusercontent.com/53051441/154876814-74401247-8114-41d0-9e1c-19e86d96eb62.png)
 
-
 **Nota:** Se sugiere abrir la imagen en una nueva pestaña para una merjor visualización.
+
+# Diagrama de Despliegue del Sistema
+
+![deployment](https://user-images.githubusercontent.com/53051441/154899018-dcc2a237-3e9b-4abb-a74c-bfd9fd525b22.png)
+
