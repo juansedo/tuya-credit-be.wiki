@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/53051441/154882789-0c993f10-4216-456c-bf1a-51254b84079b.png)
+
 # ¿Qué es CreditTuya?
 
 Para Tuya, se ha vuelto un problema que los usuarios no comprenden totalmente el uso de las tarjetas de crédito que ellos proveen y muestran inconformidad y se confunden con los análisis de cuotas mensuales que no incluyen otros gastos como la cuota de manejo.
