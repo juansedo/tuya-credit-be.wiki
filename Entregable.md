@@ -54,5 +54,5 @@ Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá 
 
 # Diagrama de Despliegue del Sistema
 
-![deployment](https://user-images.githubusercontent.com/53051441/154899018-dcc2a237-3e9b-4abb-a74c-bfd9fd525b22.png)
+![deployment](https://user-images.githubusercontent.com/53051441/154899252-700594ed-2775-4f64-983b-37b9a59131ea.png)
 
