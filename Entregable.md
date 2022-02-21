@@ -12,6 +12,10 @@ Desarrollar una aplicación móvil que le permita a los usuarios de tarjetas de 
 
 ![image](https://user-images.githubusercontent.com/53051441/154875767-c3f522e5-b486-480d-89e7-a64e6bf1b0cc.png)
 
+**Nota:** Se sugiere abrir la imagen en una nueva pestaña para una merjor visualización.
+
 # Diagrama de Componentes del Sistema
 
 ![Components-Components drawio](https://user-images.githubusercontent.com/53051441/154876131-0e8d94bb-54a5-41b4-a792-fa4afcf0ba08.png)
+
+**Nota:** Se sugiere abrir la imagen en una nueva pestaña para una merjor visualización.
