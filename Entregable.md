@@ -9,5 +9,7 @@ Desarrollar una aplicación móvil que le permita a los usuarios de tarjetas de 
 # Requisitos No Funcionales - Atributos de Calidad
 
 # Diagrama de Clases
-![Diagrama_Clases](https://user-images.githubusercontent.com/53051441/154875713-f4843f5f-30aa-4012-9862-cc960372b300.jpg)
+![Diagrama_Clases](
+![image](https://user-images.githubusercontent.com/53051441/154875767-c3f522e5-b486-480d-89e7-a64e6bf1b0cc.png)
+
 # Diagrama de Componentes del Sistema
