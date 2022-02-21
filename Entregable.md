@@ -38,7 +38,7 @@ En cuanto a tiempos de respuesta, siguiendo los lineamientos de experiencia de u
 Además de esto, el sistema estará acoplado bajo una arquitectura de tres capas, las cuales son la capa de presentación, de aplicación y de base de datos.
 Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá contar con un balanceador de carga HTTP.  
 
-# Requisitos No Funcionales - Atributos de Calidad
+<!-- # Requisitos No Funcionales - Atributos de Calidad -->
 
 # Diagrama de Clases
 
