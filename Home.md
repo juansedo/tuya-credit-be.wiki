@@ -1,5 +1,8 @@
 # ¿Qué es CreditTuya?
 
+Para Tuya, se ha vuelto un problema que los usuarios no comprenden totalmente el uso de las tarjetas de crédito que ellos proveen y muestran inconformidad y se confunden con los análisis de cuotas mensuales que no incluyen otros gastos como la cuota de manejo.
+Desde Avalon, proponemos una aplicación móvil que permita realizar simulaciones de compras de ciertos productos con las tarjetas de crédito de Tuya. Será una aplicación personalizada para el usuario, con inicio de sesión, con información de solo los productos financieros que tiene con Tuya, con lectura de QR de productos, y todo con el suficiente cuidado de hacerlo una experiencia simple y sencilla para cualquier tipo de usuario
+
 # Integrantes
 * Juan Sebastián Díaz Osorio - <jsdiazo@eafit.edu.co>
 * Santiago Hidalgo Ocampo - <shidalgoo1@eafit.edu.co>
