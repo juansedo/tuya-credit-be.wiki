@@ -62,3 +62,7 @@ Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá 
 
 ![deployment](https://user-images.githubusercontent.com/53051441/159932266-86a4f044-f4ec-45e5-9484-9d166adfe0f5.png)
 
+# Casos de Prueba
+
+
+[Documento de casos de prueba](https://docs.google.com/spreadsheets/d/1QBg8a5CZcNBHiK4DUM962jAa3eFAH0oH/edit#gid=1529848360)
