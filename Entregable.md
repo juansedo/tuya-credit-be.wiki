@@ -65,4 +65,4 @@ Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá 
 # Casos de Prueba
 
 
-[Documento de casos de prueba](https://docs.google.com/spreadsheets/d/1QBg8a5CZcNBHiK4DUM962jAa3eFAH0oH/edit#gid=1529848360)
+[Documento de casos de prueba](https://dev.azure.com/AvalonTests/)
