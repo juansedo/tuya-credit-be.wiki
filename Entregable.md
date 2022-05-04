@@ -67,7 +67,7 @@ Para mejorar tiempos de respuesta, el sistema en su capa de aplicación, podrá 
 
 [Documento de casos de prueba](https://dev.azure.com/AvalonTests/)
 
-# Diagrama de Despliegue continúo del Backend
+# Diagrama de Despliegue continuo del Backend
 
 ![image](https://user-images.githubusercontent.com/53051441/166608227-85e678ba-3110-4e64-8741-318445cb9bab.png)
 
